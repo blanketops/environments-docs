@@ -1,32 +1,54 @@
-## [0.1.6] - 2026-11-07
+## [0.1.7] - 2026-11-29
+
+### 🐛 Bug Fixes
+
+- Rewrite Developing docs with valid links
+
+### ⚙️ Miscellaneous Tasks
+
+- *(ci)* Bump blanketops/environments-bots from 0.1.0 to 0.1.1
+- *(ci)* Bump anchore/sbom-action from 0.18.0 to 0.24.3
+- *(ci)* Bump actions/attest-build-provenance from 2 to 4
+- Switch self-hosted runners to GitHub-hosted ubuntu-latest
+- Install cosign/ko/crane/syft/buf on hosted runners
+
+### ◀️ Revert
+
+- Restore self-hosted runners (billing blocks hosted runners)
 
 ### 💼 Other
 
-- Merge release/v0.1.6 into main
+- Merge release/v0.1.7 into main
+## [0.1.6] - 2026-11-07
 
 ### ⚙️ Miscellaneous Tasks
 
 - Sync develop with main after release/v0.1.5
-## [0.1.5] - 2026-11-07
+- *(release)* Update changelog for v0.1.6 (#115)
 
 ### 💼 Other
 
-- Merge release/v0.1.5 into main
+- Merge release/v0.1.6 into main
+## [0.1.5] - 2026-11-07
 
 ### ⚙️ Miscellaneous Tasks
 
 - Sync develop with main after release/v0.1.4
 - *(release)* Update changelog for v0.1.5 (#112)
-## [0.1.4] - 2026-11-07
 
 ### 💼 Other
 
-- Merge release/v0.1.4 into main
+- Merge release/v0.1.5 into main
+## [0.1.4] - 2026-11-07
 
 ### ⚙️ Miscellaneous Tasks
 
 - Sync develop with main after release/v0.1.3
 - *(release)* Update changelog for v0.1.4 (#109)
+
+### 💼 Other
+
+- Merge release/v0.1.4 into main
 ## [0.1.3] - 2026-11-07
 
 ### ⚙️ Miscellaneous Tasks
@@ -39,10 +61,6 @@
 
 - Resolve broken links in Developing documentation
 
-### 💼 Other
-
-- Merge release/v0.1.2 into main
-
 ### 📚 Documentation
 
 - Add architecting and developing sections
@@ -51,11 +69,11 @@
 
 - Sync develop with main after release/v0.1.1
 - *(release)* Update changelog for v0.1.2 (#102)
-## [0.1.1] - 2026-11-07
 
 ### 💼 Other
 
-- Merge release/v0.1.1 into main
+- Merge release/v0.1.2 into main
+## [0.1.1] - 2026-11-07
 
 ### ⚙️ Miscellaneous Tasks
 
@@ -66,15 +84,11 @@
 - Fix summary block header in CI workflow
 - Fix heredoc EOF delimiter in Summary step
 - *(release)* Update changelog for v0.1.1 (#93)
-## [0.1.0] - 2026-11-07
 
 ### 💼 Other
 
-- *(deps)* Bump environments-bots releaser to v0.0.7
-- *(deps)* Bump environments-bots releaser to v0.0.7
-- *(deps)* Bump developer binary to v0.1.0
-- Cmd/server directory (kodata symlink + main.go)
-- Merge release/v0.1.0 into main
+- Merge release/v0.1.1 into main
+## [0.1.0] - 2026-11-07
 
 ### 📚 Documentation
 
@@ -92,6 +106,14 @@
 - Sync develop with main
 - *(developer)* Run the developer bot at v0.0.8
 - *(release)* Update changelog for v0.1.0 (#84)
+
+### 💼 Other
+
+- *(deps)* Bump environments-bots releaser to v0.0.7
+- *(deps)* Bump environments-bots releaser to v0.0.7
+- *(deps)* Bump developer binary to v0.1.0
+- Cmd/server directory (kodata symlink + main.go)
+- Merge release/v0.1.0 into main
 ## [0.0.9] - 2026-10-21
 
 ### 🐛 Bug Fixes
@@ -101,10 +123,6 @@
 - *(deps)* Make the docs site install and build again after the Docusaurus bumps
 - *(deps)* Rebuild the lock from main's with react 19.3.1
 - Use the verbatim Apache-2.0 license text
-
-### 💼 Other
-
-- Merge release/v0.0.9 into main
 
 ### 📚 Documentation
 
@@ -132,6 +150,10 @@
 - Land bot writes to main through pull requests
 - Sync develop with main
 - *(release)* Update changelog for v0.0.9 (#57)
+
+### 💼 Other
+
+- Merge release/v0.0.9 into main
 ## [0.0.8] - 2026-08-20
 
 ### 🚀 Features
