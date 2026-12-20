@@ -5,6 +5,9 @@
 [build.environment]
   NODE_VERSION = "24"
 
+# Redirect rules live in static/_redirects (copied to the publish root).
+# On this site _redirects rules take precedence over [[redirects]] blocks
+# here — toml redirect rules never fired on draft deploys.
 # Old Netlify subdomain URLs -> new custom domain. Page paths are
 # unchanged (docs sit at /docs/<page> on both), so this maps 1:1.
 [[redirects]]
