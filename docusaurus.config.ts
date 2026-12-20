@@ -19,10 +19,12 @@ const config: Config = {
   },
 
   // Set the production url of your site here
-  url: 'https://blanketops-environments.netlify.app',
+  url: 'https://blanketops.dev',
   // Set the /<baseUrl>/ pathname under which your site is served
   // For GitHub pages deployment, it is often '/<projectName>/'
-  baseUrl: '/',
+  // Site is served under /docs/ on the apex domain so blanketops.dev
+  // can host other properties later.
+  baseUrl: '/docs/',
 
   // GitHub pages deployment config.
   // If you aren't using GitHub pages, you don't need these.
@@ -44,6 +46,9 @@ const config: Config = {
       'classic',
       {
         docs: {
+          // Serve docs at the site root (i.e. blanketops.dev/docs/<page>
+          // with baseUrl '/docs/') instead of nesting under /docs/docs/.
+          routeBasePath: '/',
           sidebarPath: './sidebars.ts',
           editUrl: 'https://github.com/blanketops/environments-docs/tree/main/',
           // docs/code/ holds gomarkdoc-generated Go package docs (see
