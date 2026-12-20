@@ -1,8 +1,25 @@
+## [0.1.8] - 2026-12-20
+
+### 🐛 Bug Fixes
+
+- Move redirect rules to static/_redirects, drop SPA catch-all
+- Force apex root redirect to /docs/
+
+### ⚙️ Miscellaneous Tasks
+
+- *(ci)* Bump anchore/sbom-action from 0.24.3 to 0.24.4
+- Sync develop with main after release/v0.1.7
+- Move docs site to blanketops.dev/docs
+
+### 💼 Other
+
+- Merge release/v0.1.8 into main
 ## [0.1.7] - 2026-11-29
 
 ### 🐛 Bug Fixes
 
 - Rewrite Developing docs with valid links
+- *(package)* Update version
 
 ### ⚙️ Miscellaneous Tasks
 
@@ -11,6 +28,7 @@
 - *(ci)* Bump actions/attest-build-provenance from 2 to 4
 - Switch self-hosted runners to GitHub-hosted ubuntu-latest
 - Install cosign/ko/crane/syft/buf on hosted runners
+- *(release)* Update changelog for v0.1.7 (#123)
 
 ### ◀️ Revert
 
