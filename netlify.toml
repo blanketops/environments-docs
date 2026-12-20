@@ -18,6 +18,9 @@
   from = "/"
   to = "/docs/"
   status = 301
+  # force: the Docusaurus build emits index.html at the publish root, so an
+  # unforced rule never fires and the intro page would also serve at /.
+  force = true
 
 # Docusaurus emits files at the publish root and only prefixes links with
 # baseUrl — it expects the host to map /docs/ onto that root. Rewrite
