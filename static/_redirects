@@ -1,1 +1,18 @@
-/*    /index.html   200
+# Old Netlify subdomain URLs -> new custom domain. Page paths are
+# unchanged (docs sit at /docs/<page> on both), so this maps 1:1.
+https://blanketops-environments.netlify.app/* https://blanketops.dev/:splat 301!
+
+# Apex root -> docs landing. Forced: the build emits index.html at the
+# publish root, so an unforced rule never fires and the intro page would
+# also be served at /. The apex is reserved for the future website.
+/ /docs/ 301!
+
+# Docusaurus emits files at the publish root and only prefixes links with
+# baseUrl — it expects the host to map /docs/ onto that root. Rewrite
+# (200, URL unchanged) so /docs/<page> serves build/<page>. Must come
+# before any catch-all.
+/docs/* /:splat 200
+
+# No SPA catch-all on purpose: Docusaurus emits a real file per route and
+# its own 404.html. The old `/* /index.html 200` rule masked every miss
+# (and would have served the intro page at every unknown /docs/ URL).
