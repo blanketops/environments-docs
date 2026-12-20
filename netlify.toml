@@ -5,6 +5,9 @@
 [build.environment]
   NODE_VERSION = "24"
 
+# Redirect rules live in static/_redirects (copied to the publish root).
+# On this site _redirects rules take precedence over [[redirects]] blocks
+# here — toml redirect rules never fired on draft deploys.
 # Old Netlify subdomain URLs -> new custom domain. Page paths are
 # unchanged (docs sit at /docs/<page> on both), so this maps 1:1.
 [[redirects]]
@@ -18,6 +21,9 @@
   from = "/"
   to = "/docs/"
   status = 301
+  # force: the Docusaurus build emits index.html at the publish root, so an
+  # unforced rule never fires and the intro page would also serve at /.
+  force = true
 
 # Docusaurus emits files at the publish root and only prefixes links with
 # baseUrl — it expects the host to map /docs/ onto that root. Rewrite
